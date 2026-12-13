@@ -1,0 +1,4 @@
+storePassword=ponu@2026#pitcia
+keyPassword=ponu@2026#pitcia
+keyAlias=ponu
+storeFile=ponu.jks
